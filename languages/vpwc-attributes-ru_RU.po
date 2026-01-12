@@ -1,0 +1,258 @@
+# Russian translation for VPWC Attribute Display Settings
+# Copyright (C) 2024 VP
+# This file is distributed under the same license as the VPWC Attribute Display Settings plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: VPWC Attribute Display Settings 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/vpwc-attributes\n"
+"POT-Creation-Date: 2024-01-01 12:00+0000\n"
+"PO-Revision-Date: 2024-01-01 12:00+0000\n"
+"Last-Translator: VP <vp@example.com>\n"
+"Language-Team: Russian\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.0\n"
+
+#: admin/class-vpwc-attributes-admin.php:54
+msgid "Атрибуты: вывод"
+msgstr "Атрибуты: вывод"
+
+#: admin/class-vpwc-attributes-admin.php:69
+msgid "У вас нет прав для выполнения этого действия."
+msgstr "У вас нет прав для выполнения этого действия."
+
+#: admin/class-vpwc-attributes-admin.php:70
+msgid "Ошибка доступа"
+msgstr "Ошибка доступа"
+
+#: admin/class-vpwc-attributes-admin.php:78
+msgid "Ошибка проверки безопасности. Пожалуйста, обновите страницу и попробуйте снова."
+msgstr "Ошибка проверки безопасности. Пожалуйста, обновите страницу и попробуйте снова."
+
+#: admin/class-vpwc-attributes-admin.php:79
+msgid "Ошибка безопасности"
+msgstr "Ошибка безопасности"
+
+#: admin/class-vpwc-attributes-admin.php:87
+msgid "WooCommerce не установлен или не активирован."
+msgstr "WooCommerce не установлен или не активирован."
+
+#: admin/class-vpwc-attributes-admin.php:88
+msgid "Ошибка"
+msgstr "Ошибка"
+
+#: admin/class-vpwc-attributes-admin.php:138
+msgid "У вас нет прав для доступа к этой странице."
+msgstr "У вас нет прав для доступа к этой странице."
+
+#: admin/class-vpwc-attributes-admin.php:146
+msgid "Атрибуты: вывод"
+msgstr "Атрибуты: вывод"
+
+#: admin/class-vpwc-attributes-admin.php:161
+msgid "Сохранено."
+msgstr "Сохранено."
+
+#: admin/class-vpwc-attributes-admin.php:178
+msgid "Настройки количества атрибутов"
+msgstr "Настройки количества атрибутов"
+
+#: admin/class-vpwc-attributes-admin.php:184
+msgid "Количество на листинге:"
+msgstr "Количество на листинге:"
+
+#: admin/class-vpwc-attributes-admin.php:185
+msgid "Сколько атрибутов показывать в карточке товара на странице каталога"
+msgstr "Сколько атрибутов показывать в карточке товара на странице каталога"
+
+#: admin/class-vpwc-attributes-admin.php:188
+msgid "Количество на детальной:"
+msgstr "Количество на детальной:"
+
+#: admin/class-vpwc-attributes-admin.php:189
+msgid "Сколько атрибутов показывать на странице товара"
+msgstr "Сколько атрибутов показывать на странице товара"
+
+#: admin/class-vpwc-attributes-admin.php:192
+msgid "Сохранить количество"
+msgstr "Сохранить количество"
+
+#: admin/class-vpwc-attributes-admin.php:205
+msgid "Отметь, где показывать атрибут. В листинге будет выведено максимум"
+msgstr "Отметь, где показывать атрибут. В листинге будет выведено максимум"
+
+#: admin/class-vpwc-attributes-admin.php:205
+msgid "атрибутов, на детальной —"
+msgstr "атрибутов, на детальной —"
+
+#: admin/class-vpwc-attributes-admin.php:205
+msgid "атрибутов (по полю \"Порядок\")."
+msgstr "атрибутов (по полю \"Порядок\")."
+
+#: admin/class-vpwc-attributes-admin.php:213
+msgid "Атрибут"
+msgstr "Атрибут"
+
+#: admin/class-vpwc-attributes-admin.php:214
+msgid "Таксономия"
+msgstr "Таксономия"
+
+#: admin/class-vpwc-attributes-admin.php:215
+msgid "Листинг"
+msgstr "Листинг"
+
+#: admin/class-vpwc-attributes-admin.php:216
+msgid "Детальная"
+msgstr "Детальная"
+
+#: admin/class-vpwc-attributes-admin.php:217
+msgid "Фильтр"
+msgstr "Фильтр"
+
+#: admin/class-vpwc-attributes-admin.php:218
+msgid "Порядок"
+msgstr "Порядок"
+
+#: admin/class-vpwc-attributes-admin.php:219
+msgid "Кастомный лейбл"
+msgstr "Кастомный лейбл"
+
+#: admin/class-vpwc-attributes-admin.php:220
+msgid "Ед. изм."
+msgstr "Ед. изм."
+
+#: admin/class-vpwc-attributes-admin.php:236
+msgid "да"
+msgstr "да"
+
+#: admin/class-vpwc-attributes-admin.php:248
+msgid "Сохранить"
+msgstr "Сохранить"
+
+#: admin/class-vpwc-attributes-admin.php:256
+msgid "Фильтр"
+msgstr "Фильтр"
+
+#: admin/class-vpwc-attributes-admin.php:257
+msgid "Чтобы вывести фильтры выбранных атрибутов в сайдбаре/странице — используй шорткод:"
+msgstr "Чтобы вывести фильтры выбранных атрибутов в сайдбаре/странице — используй шорткод:"
+
+#: admin/class-vpwc-attributes-admin.php:260
+msgid "Примеры использования"
+msgstr "Примеры использования"
+
+#: admin/class-vpwc-attributes-admin.php:262
+msgid "Вывод атрибутов в шаблоне темы (PHP)"
+msgstr "Вывод атрибутов в шаблоне темы (PHP)"
+
+#: admin/class-vpwc-attributes-admin.php:263
+msgid "На листинге (в цикле товаров):"
+msgstr "На листинге (в цикле товаров):"
+
+#: admin/class-vpwc-attributes-admin.php:282
+msgid "На детальной странице товара:"
+msgstr "На детальной странице товара:"
+
+#: admin/class-vpwc-attributes-admin.php:304
+msgid "Вывод через хуки WordPress (автоматически)"
+msgstr "Вывод через хуки WordPress (автоматически)"
+
+#: admin/class-vpwc-attributes-admin.php:305
+msgid "Плагин автоматически выводит атрибуты через хуки:"
+msgstr "Плагин автоматически выводит атрибуты через хуки:"
+
+#: admin/class-vpwc-attributes-admin.php:307
+msgid "Листинг:"
+msgstr "Листинг:"
+
+#: admin/class-vpwc-attributes-admin.php:307
+msgid "приоритет 15"
+msgstr "приоритет 15"
+
+#: admin/class-vpwc-attributes-admin.php:308
+msgid "Детальная:"
+msgstr "Детальная:"
+
+#: admin/class-vpwc-attributes-admin.php:308
+msgid "приоритет 25"
+msgstr "приоритет 25"
+
+#: admin/class-vpwc-attributes-admin.php:310
+msgid "Если нужно изменить место вывода, можно отключить стандартные хуки и добавить свои:"
+msgstr "Если нужно изменить место вывода, можно отключить стандартные хуки и добавить свои:"
+
+#: admin/class-vpwc-attributes-admin.php:321
+msgid "Получить только значения атрибута (без HTML)"
+msgstr "Получить только значения атрибута (без HTML)"
+
+#: admin/class-vpwc-attributes-admin.php:329
+msgid "Стилизация вывода (CSS)"
+msgstr "Стилизация вывода (CSS)"
+
+#: admin/class-vpwc-attributes-admin.php:357
+msgid "Инструкция"
+msgstr "Инструкция"
+
+#: admin/class-vpwc-attributes-admin.php:360
+msgid "Настройте количество:"
+msgstr "Настройте количество:"
+
+#: admin/class-vpwc-attributes-admin.php:360
+msgid "Укажите, сколько атрибутов показывать на листинге и детальной странице (верхняя форма)."
+msgstr "Укажите, сколько атрибутов показывать на листинге и детальной странице (верхняя форма)."
+
+#: admin/class-vpwc-attributes-admin.php:361
+msgid "Выберите атрибуты:"
+msgstr "Выберите атрибуты:"
+
+#: admin/class-vpwc-attributes-admin.php:361
+msgid "Отметьте галочками, какие атрибуты показывать в листинге, на детальной странице и в фильтрах."
+msgstr "Отметьте галочками, какие атрибуты показывать в листинге, на детальной странице и в фильтрах."
+
+#: admin/class-vpwc-attributes-admin.php:362
+msgid "Установите порядок:"
+msgstr "Установите порядок:"
+
+#: admin/class-vpwc-attributes-admin.php:362
+msgid "Задайте порядок сортировки атрибутов (меньше число = выше в списке). Атрибуты будут выводиться по возрастанию этого значения."
+msgstr "Задайте порядок сортировки атрибутов (меньше число = выше в списке). Атрибуты будут выводиться по возрастанию этого значения."
+
+#: admin/class-vpwc-attributes-admin.php:363
+msgid "Кастомные лейблы:"
+msgstr "Кастомные лейблы:"
+
+#: admin/class-vpwc-attributes-admin.php:363
+msgid "Если нужно изменить название атрибута при выводе, укажите его в поле \"Кастомный лейбл\"."
+msgstr "Если нужно изменить название атрибута при выводе, укажите его в поле \"Кастомный лейбл\"."
+
+#: admin/class-vpwc-attributes-admin.php:364
+msgid "Единицы измерения:"
+msgstr "Единицы измерения:"
+
+#: admin/class-vpwc-attributes-admin.php:364
+msgid "Добавьте единицы измерения (например, \"см\", \"кг\"), которые будут автоматически добавляться к значениям."
+msgstr "Добавьте единицы измерения (например, \"см\", \"кг\"), которые будут автоматически добавляться к значениям."
+
+#: admin/class-vpwc-attributes-admin.php:365
+msgid "Сохраните:"
+msgstr "Сохраните:"
+
+#: admin/class-vpwc-attributes-admin.php:365
+msgid "Нажмите кнопку \"Сохранить\" внизу таблицы."
+msgstr "Нажмите кнопку \"Сохранить\" внизу таблицы."
+
+#: admin/class-vpwc-attributes-admin.php:367
+msgid "Важно:"
+msgstr "Важно:"
+
+#: admin/class-vpwc-attributes-admin.php:367
+msgid "Атрибуты выводятся в порядке, указанном в поле \"Порядок\" (от меньшего к большему). Если у товара нет значения для атрибута, он не будет показан."
+msgstr "Атрибуты выводятся в порядке, указанном в поле \"Порядок\" (от меньшего к большему). Если у товара нет значения для атрибута, он не будет показан."
+
+#: includes/class-vpwc-attributes.php:86
+msgid "VPWC Attribute Display Settings требует установленного и активированного плагина WooCommerce."
+msgstr "VPWC Attribute Display Settings требует установленного и активированного плагина WooCommerce."
+
